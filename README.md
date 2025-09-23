@@ -11,3 +11,19 @@ Make sure Python 3 and `pip` are installed on your system.
    ```bash
    git clone https://github.com/your-username/flask-login-app.git
    cd flask-login-app
+python -m venv venv
+source venv/bin/activate  # On Windows use: venv\Scripts\activate
+pip install flask
+python app.py
+flask-login-app/
+
+├── app.py
+├── README.md
+└── requirements.txt  # (optional)
+if user == "admin" and pwd == "12345":
+
+To make the project more portable, include a `requirements.txt` file:
+
+```txt
+Flask
+pip freeze > requirements.txt
